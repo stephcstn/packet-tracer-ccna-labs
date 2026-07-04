@@ -1,6 +1,6 @@
 # Day 02 - Choix des Câbles et Connectique Réseau
 
-## 📋 Description du Lab
+## Description du Lab
 
 Ce laboratoire pratique est axé sur la sélection des médias physiques (cuivre vs fibre optique) et des types de connecteurs appropriés en fonction de la nature des équipements réseau et des distances géographiques imposées :
 
@@ -10,11 +10,11 @@ Ce laboratoire pratique est axé sur la sélection des médias physiques (cuivre
 
 > **Contrainte de l'exercice :** L'option _Auto MDI-X_ est désactivée. Le choix entre câble droit (_Straight-Through_) et câble croisé (_Cross-Over_) doit être rigoureusement respecté.
 
-## 📸 Topologie
+## Topologie
 
 ![Topologie du réseau](./topology.png)
 
-## 🛠️ Règles de câblage appliquées
+## Règles de câblage appliquées
 
 Pour valider ce lab, les décisions d'ingénierie réseau suivantes ont été appliquées :
 
@@ -26,7 +26,7 @@ Pour valider ce lab, les décisions d'ingénierie réseau suivantes ont été ap
 | **Switch ↔ Switch**   | Variable | Même nature (Switch/Switch)   | **Câble Croisé** _(Copper Cross-Over)_      | Nécessaire pour croiser les paires d'émission (Tx) et de réception (Rx) entre commutateurs.                            |
 | **Switch ↔ PC / SRV** | Variable | Nature différente             | **Câble Droit** _(Copper Straight-Through)_ | Connexion classique d'extrémité (_Access link_).                                                                       |
 
-## 🧠 Concepts clés retenus
+## Concepts clés retenus
 
 - La limite théorique et pratique d'un câble en cuivre Ethernet (catégorie 5e/6) est de **100 mètres**.
 - La fibre **Multimode** est idéale pour les liaisons internes (Data Centers, bâtiments proches) jusqu'à **550 mètres**.
